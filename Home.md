@@ -1,1 +1,1 @@
-Welcome to the Babel wiki!
+[ProcessBabelTranslate Tutorial](https://github.com/dadish/Babel/wiki/ProcessBabelTranslate-Tutorial)
