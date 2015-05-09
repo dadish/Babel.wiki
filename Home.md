@@ -1,1 +1,1 @@
-[ProcessBabelTranslate Tutorial](https://github.com/dadish/Babel/wiki/ProcessBabelTranslate-Tutorial)
+Hello
